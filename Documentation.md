@@ -1,1 +1,1 @@
-test
+For the database model see: [[Database]]
