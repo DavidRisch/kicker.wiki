@@ -1,3 +1,5 @@
-See [[https://github.com/DavidRisch/kicker/blob/master/CONTRIBUTING.md]]
+For the workflow see [[https://github.com/DavidRisch/kicker/blob/master/CONTRIBUTING.md]]
 
-Table of [[Tasks]]
+If you want to contribute see Table of [[Tasks]]
+
+For the documentation see [[Documentation]]
