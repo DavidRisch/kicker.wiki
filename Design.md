@@ -2,6 +2,4 @@
 
 [[images/design_gridsystem.png]]
 
-[[images/Startseite.jpeg]]
-
 [[images/Template.png]]
