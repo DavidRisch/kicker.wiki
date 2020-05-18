@@ -1,5 +1,5 @@
-Home:
+Home
 * Table of Tasks
 * Documentation
- * Database
- * Design
+    * Database
+    * Design
