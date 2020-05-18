@@ -12,7 +12,7 @@ White: ffffffff
 Turquoise: 31bebeff
 
 Gray: bababaff
-### Input field
+### Input Box
 Black: 000000ff
 
 Turquoise: 31bebeff
@@ -22,6 +22,7 @@ sans-serif
 ## Example
 [[images/Farben_des_Designs.png]]
 
+# Grid for Standardized Design
 [[images/design_gridsystem.png]]
 
 [[images/Template.png]]
