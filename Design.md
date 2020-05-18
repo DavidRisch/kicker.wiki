@@ -24,5 +24,3 @@ sans-serif
 
 # Grid for Standardized Design
 [[images/design_gridsystem.png]]
-
-[[images/Template.png]]
