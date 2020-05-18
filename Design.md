@@ -1,7 +1,7 @@
-# Colorscheme
-## RGB Values
+# Color Scheme
+## RGBA Values
 ### Background
-Light Gray: 2a333cff
+Light Gray: 2a333cff\n
 Dark Gray: 12141eff
 Turquoise: 31bebeff
 ### Text Colors
