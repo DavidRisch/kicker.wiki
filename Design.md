@@ -1,15 +1,20 @@
 # Color Scheme
 ## RGBA Values
 ### Background
-Light Gray: 2a333cff\n
+Light Gray: 2a333cff
+
 Dark Gray: 12141eff
+
 Turquoise: 31bebeff
 ### Text Colors
 White: ffffffff
+
 Turquoise: 31bebeff
+
 Gray: bababaff
 ### Input field
 Black: 000000ff
+
 Turquoise: 31bebeff
 ## Text Style
 sans-serif
