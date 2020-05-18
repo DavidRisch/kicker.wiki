@@ -1,4 +1,4 @@
-Home
+[**Home**](https://github.com/DavidRisch/kicker/wiki)
 * [Table of Tasks](https://github.com/DavidRisch/kicker/wiki/Tasks)
 * [Documentation](https://github.com/DavidRisch/kicker/wiki/Documentation)
     * [Database](https://github.com/DavidRisch/kicker/wiki/Database)
