@@ -3,4 +3,4 @@ The following Use Cases can be found in this wiki:
 * [[Game Creation]]
 * [[Tournament Creation]]
 * [[Group Creation]]
-* Joining a Group
+* [[Joining a Group]]
