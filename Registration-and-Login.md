@@ -1,6 +1,6 @@
 # Use Case
 [[images/uc_registrierung_anmeldung.png]]
-# Aktivitätsdiagramm
+# Activity Diagram
 [[images/aktiv_reg_anm.png]]
 # Template
 ## Registrieren
