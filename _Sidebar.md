@@ -8,3 +8,4 @@
         * [Game Creation](https://github.com/DavidRisch/kicker/wiki/Game-Creation)
         * [Tournament Creation](https://github.com/DavidRisch/kicker/wiki/Tournament-Creation)
         * [Group Creation](https://github.com/DavidRisch/kicker/wiki/Group-Creation)
+        * [Joining a Group](https://github.com/DavidRisch/kicker/wiki/Joining-a-Group)
