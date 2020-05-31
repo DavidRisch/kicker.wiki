@@ -2,7 +2,7 @@
 [[images/uc_registrierung_anmeldung.png]]
 # Activity Diagram
 [[images/aktiv_reg_anm.png]]
-# Template
+# Template (German)
 ## Registrieren
 * **Use Case:** Registrieren
 * **Ziel:** Registriert
