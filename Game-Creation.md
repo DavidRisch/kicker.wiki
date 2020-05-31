@@ -3,3 +3,6 @@
 
 # Activity Diagram
 [[images/aktiv_spiel.png]]
+
+# Template
+TODO
