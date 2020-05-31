@@ -6,3 +6,4 @@
     * [Use Cases](https://github.com/DavidRisch/kicker/wiki/Use-Cases)
         * [Registration and Login](https://github.com/DavidRisch/kicker/wiki/Registration-and-Login)
         * [Game Creation](https://github.com/DavidRisch/kicker/wiki/Game-Creation)
+        * [Tournament Creation](https://github.com/DavidRisch/kicker/wiki/Tournament-Creation)
