@@ -4,5 +4,5 @@
 # Activity Diagram
 [[images/aktiv_spiel.png]]
 
-# Template
+# Template (German)
 TODO
