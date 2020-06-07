@@ -17,5 +17,5 @@
 4. Gruppenansicht anzeigen
 5. Startseite anzeigen
 * **Erweiterungen:** 1a. Auf Kicker-Website anmelden
-	2b. Beitrittsanfrage ablehnen
+2b. Beitrittsanfrage ablehnen
 * **Alternativen:** /
